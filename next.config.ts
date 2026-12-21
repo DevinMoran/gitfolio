@@ -4,7 +4,8 @@ const isProd = process.env.NODE_ENV === "production";
 
 const nextConfig: NextConfig = {
   output: "export",  // Required for static export to GitHub Pages
-  basePath: isProd ? "/gfbs3-portfolio-demo" : "",  // Adjust to your repository name
+  // basePath: isProd ? "/gfbs3-portfolio-demo" : "",  // Adjust to your repository name
+  basePath: isProd ? "/gitfolio" : "",
   images: {
     unoptimized: true, // Required for Next.js Image component on GitHub Pages
   },
